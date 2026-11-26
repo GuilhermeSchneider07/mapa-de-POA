@@ -97,6 +97,54 @@
         "coordinates": [-51.202678, -30.033806]
       }
     },
+        {
+      "type": "Feature",
+      "properties": {
+        "nome": "Arenal Luiz Guaranaha",
+        "categoria": "Quilombo",
+        "descricao": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-51.22491850324645, -30.045258497344776]
+      }
+    },
+        {
+      "type": "Feature",
+      "properties": {
+        "nome": "Família Silva",
+        "categoria": "Quilombo",
+        "descricao": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-51.17196849386993, -30.030332823568532]
+      }
+    },
+            {
+      "type": "Feature",
+      "properties": {
+        "nome": "Fidélix",
+        "categoria": "Quilombo",
+        "descricao": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-51.21634569766145 , -30.04526565796942]
+      }
+    },
+                {
+      "type": "Feature",
+      "properties": {
+        "nome": "dos Machados",
+        "categoria": "Quilombo",
+        "descricao": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-51.139371009968755, -29.99457368753764]
+      }
+    },
     {
       "type": "Feature",
       "properties": {
