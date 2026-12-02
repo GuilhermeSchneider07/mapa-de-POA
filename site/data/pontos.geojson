@@ -45,7 +45,7 @@
                 "Falso."
             ],
             "resposta": 1,
-            "explicacao": "O nome oficial do parque foi alterado em dois momentos distintos, o primeiro em 1884, e o segundo em 1935 com a justificatica de homenagear ao centenário da Guerra Farroupilha. Todavia, a alteração fez parte de um movimento de apagamento da história da população negra e afastamento das suas práticas culturais e religiosas da região central."
+            "explicacao": "O nome oficial do parque foi alterado em dois momentos, o primeiro em 1884, e o segundo em 1935 com a justificatica de homenagear ao centenário da Guerra Farroupilha. Todavia, a alteração fez parte de um movimento de apagamento da história da população negra e afastamento das suas práticas culturais e religiosas da região central."
         }
       },
       "geometry": {
@@ -63,7 +63,7 @@
           "imagens/praca-tambor/praca-tambor.jpeg"
         ],
         "quiz": {
-            "pergunta": "O nome da praça ",
+            "pergunta": "",
             "opcoes": [
                 "",
                 "",
@@ -90,12 +90,12 @@
           "imagens/igreja-dores/igreja-dores2.jpeg"
         ],
         "quiz": {
-            "pergunta": "Quanto tempo levou a construção da Igreja?",
+            "pergunta": "Qual o motivo para a demora na construção da igreja?",
             "opcoes": [
-                "Século XVIII",
-                "Século XIX",
-                "Século XX",
-                "Século XXI"
+                "Falta de recursos financeiros",
+                "Uma maldição",
+                "Os materiais eram importados de paíeses estrangeiros",
+                "Sabotagens"
             ],
             "resposta": 1,
             "explicacao": "A construção da igreja começou no século XIX."
@@ -117,7 +117,7 @@
           "imagens/rosario/rosario2.jpeg"
         ],
         "quiz": {
-            "pergunta": "A paróquia foi construída com o financiamento da Igreja Católica",
+            "pergunta": "A paróquia foi construída com o financiamento da Igreja Católica ",
             "opcoes": [
                 "",
                 "",
@@ -152,8 +152,8 @@
                 "Breaking, grafite, rap, poesia e educação",
                 "DJ, MC, breaking e graffiti, conhecimento"
             ],
-            "resposta": 1,
-            "explicacao": "A construção da igreja começou no século XIX."
+            "resposta": 3,
+            "explicacao": "Os quatro elementos inicialmente associados à cultura Hip Hop foram o DJ, o MC, o Breaking e o Graffiti. Posteriormente, foi adicionado o conhecimento, este refere-se à consciência social e política para entender como se opor à desigualdade e opressão."
         }
       },
       "geometry": {
@@ -244,7 +244,7 @@
       "properties": {
         "nome": "Quilombo Fidélix",
         "categoria": "Quilombo",
-        "descricao": ""
+        "descricao": "Formado por 32 famílias, a maioria vindas de Santana do Livramento nos anos 80, o Quilombo Fidélix é localizado na antiga ilhota."
       },
       "geometry": {
         "type": "Point",
@@ -256,7 +256,7 @@
       "properties": {
         "nome": "Quilombo dos Machados",
         "categoria": "Quilombo",
-        "descricao": ""
+        "descricao": "O território foi retomado em 2012, após a desapropriação do terreno em função especulação imobiliária. A retomada do território foi feita por meio de uma ocupação de um terreno ocioso para a organização do Quilombo dos Machados, reinvidicando o direito constitucional ao território tradicional. Atualmente, o Quilombo dos Machados é reconhecido como um território quilombola e conta com diversas iniciativas culturais e sociais voltadas para a comunidade."
       },
       "geometry": {
         "type": "Point",
@@ -270,15 +270,13 @@
         "categoria": "Quilombo",
         "descricao": "",
         "quiz": {
-            "pergunta": "Quais são os pilares da cultura Hip Hop?",
+            "pergunta": "Hoje o território quilombola com certificado da Fundação Cultural Palmares é respeitado e protegido.",
             "opcoes": [
-                "Uma farmácia São João",
-                "Um posto de gasolina",
-                "",
-                "Um quilombo"
+                "Verdadeiro",
+                "Falso"
             ],
-            "resposta": 3,
-            "explicacao": ""
+            "resposta": 1,
+            "explicacao": "Os moradores do Quilombo Kédi sofreram em 2026 ameaças e subornos da prefeitura, através de uma empresa privada de segurança, para que deixem seu território e assinem um termo onde abrem mão de seu reconhecimento como quilombola, ou seja, perdem seus direitos e identidades. O terreno foi cedido pela prefeitura para as empresas CFL e Country Empreendimentos em agosto de 2022."
         }
       },
       "geometry": {
@@ -301,6 +299,5 @@
         "coordinates": [-51.2262116, -30.0381072]
       }
     }
-
   ]
 }
