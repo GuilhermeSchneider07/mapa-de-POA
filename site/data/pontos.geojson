@@ -140,9 +140,9 @@
         "categoria": "Museu",
         "descricao": "Com sua inauguração em dezembro de 2023, foi o primeiro museu do Hip Hop da América Latina. Seu principal objetivo é a preservação da cultura e história Hip Hop gaúcho através de suas exposições e acervos, atividades educativas e eventos culturais.",
         "imagens": [
-            "imagens/museu-do-hip-hop/museudohiphop1.jpeg",
-            "imagens/museu-do-hip-hop/museudohiphop2.jpeg",
-            "imagens/museu-do-hip-hop/museudohiphop3.jpeg"
+            "imagens/museu-hip-hop/museudohiphop1.jpeg",
+            "imagens/museu-hip-hop/museudohiphop2.jpeg",
+            "imagens/museu-hip-hop/museudohiphop3.jpeg"
           ],
           "quiz": {
             "pergunta": "Quais são os pilares da cultura Hip Hop?",
