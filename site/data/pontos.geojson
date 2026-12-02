@@ -33,11 +33,20 @@
       "properties": {
         "nome": "Parque da Redenção",
         "categoria": "Parque",
-        "descricao": "Em 1884, a Câmara Municipal renomeou a Várzea do Bom Fim para Parque da Redenção em homenagem ao movimento abolicionista e à libertação da população escravizada. O terreno, que fazia parte da área da Colônia Africana, era o local onde a população negra realizava festas e batuques.",
+        "descricao": "Em 1884, a Câmara Municipal renomeou a Várzea do Bom Fim para Parque da Redenção em homenagem ao movimento abolicionista e à libertação da população escravizada. O terreno, que fazia parte da área da Colônia Africana, era o local onde a população negra realizava suas expressões culturais e batuques.",
         "imagens": [
           "imagens/parque-da-redencao/parque-da-redencao1.jpeg",
           "imagens/parque-da-redencao/parque-da-redencao2.jpeg"
-        ]
+        ],
+        "quiz": {
+            "pergunta": "O parque teve seu nome mudado após a Guerra Farroupilha?",
+            "opcoes": [
+                "Verdadeiro.",
+                "Falso."
+            ],
+            "resposta": 1,
+            "explicacao": "O nome oficial do parque foi alterado em dois momentos distintos, o primeiro em 1884, e o segundo em 1935 com a justificatica de homenagear ao centenário da Guerra Farroupilha. Todavia, a alteração fez parte de um movimento de apagamento da história da população negra e afastamento das suas práticas culturais e religiosas da região central."
+        }
       },
       "geometry": {
         "type": "Point",
@@ -52,7 +61,18 @@
         "descricao": "A praça Brigadeiro Sampaio já teve vários nomes ao longo de sua história: o primeiro foi Largo da Forca, uma vez que o local servia como palco para execuções cerimoniais de escravizados. Entretanto, após a Guerra dos Farrapos, o local foi ressignificado com a crescente urbanização, deixando a sua trágica origem enterrada. Atualmente, a praça conta com uma instalação “Tambor”, símbolo escolhido pelo Museu do Percurso Negro para representar algo que “percute e repercute”, a fim de manter viva a memória daqueles que ali foram brutalmemnte violentados tantos anos antes.",
         "imagens": [
           "imagens/praca-tambor/praca-tambor.jpeg"
-        ]
+        ],
+        "quiz": {
+            "pergunta": "O nome da praça ",
+            "opcoes": [
+                "",
+                "",
+                "",
+                ""
+            ],
+            "resposta": 0,
+            "explicacao": ""
+        }
       },
       "geometry": {
         "type": "Point",
@@ -95,7 +115,18 @@
         "imagens": [
           "imagens/rosario/rosario1.jpeg",
           "imagens/rosario/rosario2.jpeg"
-        ]
+        ],
+        "quiz": {
+            "pergunta": "",
+            "opcoes": [
+                "",
+                "",
+                "",
+                ""
+            ],
+            "resposta": 0,
+            "explicacao": ""
+        }
       },
       "geometry": {
         "type": "Point",
@@ -116,10 +147,10 @@
           "quiz": {
             "pergunta": "Quais são os pilares da cultura Hip Hop?",
             "opcoes": [
-                "Dança, sabedoria, música, arte e ",
-                "",
-                "",
-                "DJ, MC, Breaking e Graffiti, conhecimento"
+                "Dança, sabedoria, rap, arte e poesia",
+                "DJ, MC, dança, desenho e conhecimento",
+                "Breaking, grafite, rap, poesia e educação",
+                "DJ, MC, breaking e graffiti, conhecimento"
             ],
             "resposta": 1,
             "explicacao": "A construção da igreja começou no século XIX."
@@ -135,7 +166,22 @@
       "properties": {
         "nome": "Dandara dos Palmares",
         "categoria": "Monumento",
-        "descricao": "Escultura inaugurada em primeiro de agosto de 2026 de autoria dos artistas Adriana Xaplin, Jeanice Dias Ramos, Paulo Corrêa, Rafael do Nascimento Garcia, Ricardo Cardoso, Sabrina Stephanou, Tiago Gonçalves e Vinicius Vieira, homenageia a guerreira e uma das líderes do Quilombo dos Palmares."
+        "descricao": "Escultura inaugurada em primeiro de agosto de 2026 de autoria dos artistas Adriana Xaplin, Jeanice Dias Ramos, Paulo Corrêa, Rafael do Nascimento Garcia, Ricardo Cardoso, Sabrina Stephanou, Tiago Gonçalves e Vinicius Vieira, homenageia a guerreira e uma das líderes do Quilombo dos Palmares.",
+        "imagens": [
+          "imagens/dandara/dandara1.jpeg",
+          "imagens/dandara/dandara2.jpeg"
+        ],
+        "quiz": {
+            "pergunta": "",
+            "opcoes": [
+                "",
+                "",
+                "",
+                ""
+            ],
+            "resposta": 0,
+            "explicacao": ""
+        }
       },
       "geometry": {
         "type": "Point",
@@ -147,7 +193,22 @@
       "properties": {
         "nome": "Colônia Africana",
         "categoria": "Área",
-        "descricao": "Apesar de não existirem documentos que afirmem de forma precisa quando as primeiras pessoas libertas se instalaram, ou mesmo onde se instalaram, é fato que, após 1884, as regiões que hoje englobam desde o bairro Rio Branco e Moinhos de Vento até o bairro Santana formaram a chamada Colônia Africana. Os registros são restritos a jornais que retratam um local caracterizado por criminalidade e pobreza, com poucos serviços urbanos presentes, à exceção da repressão policial. A diminuição da população negra na região é associada com a criação de um imposto para regiões suburbanas, obrigando a população a migrar para regiões mais ao leste do território da capital."
+        "descricao": "Apesar de não existirem documentos que afirmem de forma precisa quando as primeiras pessoas libertas se instalaram, ou mesmo onde se instalaram, é fato que, após 1884, as regiões que hoje englobam desde o bairro Rio Branco e Moinhos de Vento até o bairro Santana formaram a chamada Colônia Africana. Os registros são restritos a jornais que retratam um local caracterizado por criminalidade e pobreza, com poucos serviços urbanos presentes, à exceção da repressão policial. A diminuição da população negra na região é associada com a criação de um imposto para regiões suburbanas, obrigando a população a migrar para regiões mais ao leste do território da capital.",
+        "imagens": [
+          "imagens/colonia-africana/colonia-africana1.jpeg",
+          "imagens/colonia-africana/colonia-africana2.jpeg"
+        ],
+        "quiz": {
+            "pergunta": "",
+            "opcoes": [
+                "",
+                "",
+                "",
+                ""
+            ],
+            "resposta": 0,
+            "explicacao": ""
+        }
       },
       "geometry": {
         "type": "Point",
@@ -216,7 +277,7 @@
                 "",
                 "Um quilombo"
             ],
-            "resposta": 1,
+            "resposta": 3,
             "explicacao": ""
         }
       },
