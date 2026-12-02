@@ -318,6 +318,16 @@ function createQuiz(
     return container;
 }
 
+function getPointColor(categoria) {
+    const cores = {
+        "Museu": "#2563eb",
+        "Monumento": "#16a34a",
+        "Quilombo": "#dc2626",
+        "Área": "#d97706"
+    };
+
+    return cores[categoria] || "#6b7280";
+}
 
 // Carregar camada de pontos de referência
 async function loadPoints() {
@@ -331,11 +341,14 @@ async function loadPoints() {
 
     return L.geoJSON(data, {
         pointToLayer: function(feature, latlng) {
+            const categoria = feature.properties.categoria;
+            const cor = getPointColor(categoria);
+
             return L.circleMarker(latlng, {
                 radius: 7,
-                color: "#d10f0f",
+                color: cor,
                 weight: 2,
-                fillColor: "#d97706",
+                fillColor: cor,
                 fillOpacity: 1
             });
         },
