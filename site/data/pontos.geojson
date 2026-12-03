@@ -12,20 +12,23 @@
           "imagens/mercado-publico/mercado-publico2.jpeg"
         ],
         "quiz": {
-            "pergunta": "A qual orixá é destinado o assentamento presente no centro do mercado?",
-            "opcoes": [
-                "Bará",
-                "Oxum",
-                "Iansã",
-                "Xangô"
-            ],
-            "resposta": 0,
-            "explicacao": "O assentamento é destinado ao orixá Bará."
+          "pergunta": "A qual orixá é destinado o assentamento presente no centro do mercado?",
+          "opcoes": [
+            "Bará",
+            "Oxum",
+            "Iansã",
+            "Xangô"
+          ],
+          "resposta": 0,
+          "explicacao": "O assentamento é destinado ao orixá Bará."
         }
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-51.2278, -30.0277]
+        "coordinates": [
+          -51.2278,
+          -30.0277
+        ]
       }
     },
     {
@@ -39,18 +42,21 @@
           "imagens/parque-da-redencao/parque-da-redencao2.jpeg"
         ],
         "quiz": {
-            "pergunta": "O parque teve seu nome mudado após a Guerra Farroupilha?",
-            "opcoes": [
-                "Verdadeiro.",
-                "Falso."
-            ],
-            "resposta": 1,
-            "explicacao": "O nome oficial do parque foi alterado em dois momentos, o primeiro em 1884, e o segundo em 1935 com a justificatica de homenagear ao centenário da Guerra Farroupilha. Todavia, a alteração fez parte de um movimento de apagamento da história da população negra e afastamento das suas práticas culturais e religiosas da região central."
+          "pergunta": "O parque teve seu nome mudado após a Guerra Farroupilha?",
+          "opcoes": [
+            "Verdadeiro.",
+            "Falso."
+          ],
+          "resposta": 1,
+          "explicacao": "O nome oficial do parque foi alterado em dois momentos, o primeiro em 1884, e o segundo em 1935 com a justificatica de homenagear ao centenário da Guerra Farroupilha. Todavia, a alteração fez parte de um movimento de apagamento da história da população negra e afastamento das suas práticas culturais e religiosas da região central."
         }
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-51.2177, -30.0378]
+        "coordinates": [
+          -51.2177,
+          -30.0378
+        ]
       }
     },
     {
@@ -63,20 +69,23 @@
           "imagens/praca-tambor/praca-tambor.jpeg"
         ],
         "quiz": {
-            "pergunta": "Qual o outro nome da Praça do Tambor?",
-            "opcoes": [
-                "Parque Redenção",
-                "Praça Brigadeiro Sampaio",
-                "ENCOL",
-                "Parcão"
-            ],
-            "resposta": 1,
-            "explicacao": "A Praça do Tambor também é conhecida como Praça Brigadeiro Sampaio.""
+          "pergunta": "Qual o outro nome da Praça do Tambor?",
+          "opcoes": [
+            "Parque Redenção",
+            "Praça Brigadeiro Sampaio",
+            "ENCOL",
+            "Parcão"
+          ],
+          "resposta": 1,
+          "explicacao": ""
         }
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-51.238619, -30.032170]
+        "coordinates": [
+          -51.238619,
+          -30.03217
+        ]
       }
     },
     {
@@ -90,20 +99,23 @@
           "imagens/igreja-dores/igreja-dores2.jpeg"
         ],
         "quiz": {
-            "pergunta": "Qual o motivo para a demora na construção da igreja?",
-            "opcoes": [
-                "Falta de recursos financeiros",
-                "Uma maldição",
-                "Os materiais eram importados de paíeses estrangeiros",
-                "Sabotagens"
-            ],
-            "resposta": 1,
-            "explicacao": "A construção da igreja começou no século XIX."
+          "pergunta": "Qual o motivo para a demora na construção da igreja?",
+          "opcoes": [
+            "Falta de recursos financeiros",
+            "Uma maldição",
+            "Os materiais eram importados de paíeses estrangeiros",
+            "Sabotagens"
+          ],
+          "resposta": 1,
+          "explicacao": "A construção da igreja começou no século XIX."
         }
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-51.235360, -30.032680]
+        "coordinates": [
+          -51.23536,
+          -30.03268
+        ]
       }
     },
     {
@@ -115,11 +127,14 @@
         "imagens": [
           "imagens/rosario/rosario1.jpeg",
           "imagens/rosario/rosario2.jpeg"
-        ]  
+        ]
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-51.22562495511558, -30.02562495511558]
+        "coordinates": [
+          -51.22562495511558,
+          -30.02562495511558
+        ]
       }
     },
     {
@@ -129,28 +144,31 @@
         "categoria": "Museu",
         "descricao": "Com sua inauguração em dezembro de 2023, foi o primeiro museu do Hip Hop da América Latina. Seu principal objetivo é a preservação da cultura e história Hip Hop gaúcho através de suas exposições e acervos, atividades educativas e eventos culturais.",
         "imagens": [
-            "imagens/museu-hip-hop/museudohiphop1.jpeg",
-            "imagens/museu-hip-hop/museudohiphop2.jpeg",
-            "imagens/museu-hip-hop/museudohiphop3.jpeg"
+          "imagens/museu-hip-hop/museudohiphop1.jpeg",
+          "imagens/museu-hip-hop/museudohiphop2.jpeg",
+          "imagens/museu-hip-hop/museudohiphop3.jpeg"
+        ],
+        "quiz": {
+          "pergunta": "Quais são os pilares da cultura Hip Hop?",
+          "opcoes": [
+            "Dança, sabedoria, rap, arte e poesia",
+            "DJ, MC, dança, desenho e conhecimento",
+            "Breaking, grafite, rap, poesia e educação",
+            "DJ, MC, breaking e graffiti, conhecimento"
           ],
-          "quiz": {
-            "pergunta": "Quais são os pilares da cultura Hip Hop?",
-            "opcoes": [
-                "Dança, sabedoria, rap, arte e poesia",
-                "DJ, MC, dança, desenho e conhecimento",
-                "Breaking, grafite, rap, poesia e educação",
-                "DJ, MC, breaking e graffiti, conhecimento"
-            ],
-            "resposta": 3,
-            "explicacao": "Os quatro elementos inicialmente associados à cultura Hip Hop foram o DJ, o MC, o Breaking e o Graffiti. Posteriormente, foi adicionado o conhecimento, este refere-se à consciência social e política para entender como se opor à desigualdade e opressão."
+          "resposta": 3,
+          "explicacao": "Os quatro elementos inicialmente associados à cultura Hip Hop foram o DJ, o MC, o Breaking e o Graffiti. Posteriormente, foi adicionado o conhecimento, este refere-se à consciência social e política para entender como se opor à desigualdade e opressão."
         }
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-51.150237, -30.025763]
+        "coordinates": [
+          -51.150237,
+          -30.025763
+        ]
       }
     },
-        {
+    {
       "type": "Feature",
       "properties": {
         "nome": "Dandara dos Palmares",
@@ -160,11 +178,13 @@
           "imagens/dandara/dandara1.jpeg",
           "imagens/dandara/dandara2.jpeg"
         ]
-        }
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-51.230687544714286, -30.083262264968152]
+        "coordinates": [
+          -51.230687544714286,
+          -30.083262264968152
+        ]
       }
     },
     {
@@ -177,14 +197,16 @@
           "imagens/colonia-africana/colonia-africana1.jpeg",
           "imagens/colonia-africana/colonia-africana2.jpeg"
         ]
-        }
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-51.202678, -30.033806]
+        "coordinates": [
+          -51.202678,
+          -30.033806
+        ]
       }
     },
-        {
+    {
       "type": "Feature",
       "properties": {
         "nome": "Arenal Luiz Guaranaha",
@@ -193,10 +215,13 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-51.22491850324645, -30.045258497344776]
+        "coordinates": [
+          -51.22491850324645,
+          -30.045258497344776
+        ]
       }
     },
-        {
+    {
       "type": "Feature",
       "properties": {
         "nome": "Família Silva",
@@ -205,10 +230,13 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-51.17196849386993, -30.030332823568532]
+        "coordinates": [
+          -51.17196849386993,
+          -30.030332823568532
+        ]
       }
     },
-            {
+    {
       "type": "Feature",
       "properties": {
         "nome": "Quilombo Fidélix",
@@ -217,10 +245,13 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-51.21634569766145 , -30.04526565796942]
+        "coordinates": [
+          -51.21634569766145,
+          -30.04526565796942
+        ]
       }
     },
-                {
+    {
       "type": "Feature",
       "properties": {
         "nome": "Quilombo dos Machados",
@@ -229,28 +260,34 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-51.139371009968755, -29.99457368753764]
+        "coordinates": [
+          -51.139371009968755,
+          -29.99457368753764
+        ]
       }
     },
-                    {
+    {
       "type": "Feature",
       "properties": {
         "nome": "Quilombo Kédi",
         "categoria": "Quilombo",
         "descricao": "",
         "quiz": {
-            "pergunta": "Hoje o território quilombola com certificado da Fundação Cultural Palmares é respeitado e protegido.",
-            "opcoes": [
-                "Verdadeiro",
-                "Falso"
-            ],
-            "resposta": 1,
-            "explicacao": "Os moradores do Quilombo Kédi sofreram em 2026 ameaças e subornos da prefeitura, através de uma empresa privada de segurança, para que deixem seu território e assinem um termo onde abrem mão de seu reconhecimento como quilombola, ou seja, perdem seus direitos e identidades. O terreno foi cedido pela prefeitura para as empresas CFL e Country Empreendimentos em agosto de 2022."
+          "pergunta": "Hoje o território quilombola com certificado da Fundação Cultural Palmares é respeitado e protegido.",
+          "opcoes": [
+            "Verdadeiro",
+            "Falso"
+          ],
+          "resposta": 1,
+          "explicacao": "Os moradores do Quilombo Kédi sofreram em 2026 ameaças e subornos da prefeitura, através de uma empresa privada de segurança, para que deixem seu território e assinem um termo onde abrem mão de seu reconhecimento como quilombola, ou seja, perdem seus direitos e identidades. O terreno foi cedido pela prefeitura para as empresas CFL e Country Empreendimentos em agosto de 2022."
         }
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-51.17045046870116, -30.027655239270256]
+        "coordinates": [
+          -51.17045046870116,
+          -30.027655239270256
+        ]
       }
     },
     {
@@ -259,15 +296,17 @@
         "nome": "Largo Zumbi dos Palmares",
         "categoria": "Área",
         "descricao": "A região hoje conhecida como Cidade Baixa era chamada, antes da urbanização, de 'Emboscada': um local com vegetação densa e de difícil acesso, onde escondiam-se os escravizados fugitivos. Em 2002, foi aprovada a Lei 9035/02, pela prefeitura de Porto Alegre, que mudou oficialmente o nome de Largo da Epatur para Largo Zumbi dos Palmares, em homenagem ao líder do Quilombo dos Palmares, que resistiu à escravidão no Brasil Colonial.",
-        "imagens":[
+        "imagens": [
           "imagens/largo-zumbi/largo-zumbi.jpeg"
         ]
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-51.2262116, -30.0381072]
+        "coordinates": [
+          -51.2262116,
+          -30.0381072
+        ]
       }
     }
   ]
 }
-
