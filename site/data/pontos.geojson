@@ -71,7 +71,8 @@
                 "Parcão"
             ],
             "resposta": 1,
-            "explicacao": ""
+            "explicacao": ""resposta": 1,
+"explicacao": "A Praça do Tambor também é conhecida como Praça Brigadeiro Sampaio.""
         }
       },
       "geometry": {
@@ -115,8 +116,7 @@
         "imagens": [
           "imagens/rosario/rosario1.jpeg",
           "imagens/rosario/rosario2.jpeg"
-        ]
-        }
+        ]  
       },
       "geometry": {
         "type": "Point",
