@@ -1,4 +1,19 @@
-{
+[22:42, 02/12/2026] Rafaela Macagnan: {
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nome": "Mercado Público",
+        "categoria": "Histórico",
+        "descricao": "Foi construído entre os anos de 1864 e 1869 por pessoas escravizadas cujo orixá cultuado era Bará, detentor das chaves que abrem oportunidades e caminhos, e, para homenageá-lo, teriam sido eles que construíram o assentamento presente no centro do mercado. Hoje, o prédio, além de um importante centro comercial para a população, é local de diversas festividades e manifestações culturais afro-brasileiras.",
+        "imagens": [
+          "imagens/mercado-publico/mercado-publico1.jpeg",
+          "imagens/mercado-publico/mercado-publico2.jpeg"
+        ],
+        "quiz": {
+…
+[22:42, 02/12/2026] Rafaela Macagnan: {
   "type": "FeatureCollection",
   "features": [
     {
@@ -63,14 +78,14 @@
           "imagens/praca-tambor/praca-tambor.jpeg"
         ],
         "quiz": {
-            "pergunta": "",
+            "pergunta": "Qual o outro nome da Praça do Tambor?",
             "opcoes": [
-                "",
-                "",
-                "",
-                ""
+                "Parque Redenção",
+                "Praça Brigadeiro Sampaio",
+                "ENCOL",
+                "Parcão"
             ],
-            "resposta": 0,
+            "resposta": 1,
             "explicacao": ""
         }
       },
@@ -115,17 +130,7 @@
         "imagens": [
           "imagens/rosario/rosario1.jpeg",
           "imagens/rosario/rosario2.jpeg"
-        ],
-        "quiz": {
-            "pergunta": "A paróquia foi construída com o financiamento da Igreja Católica ",
-            "opcoes": [
-                "",
-                "",
-                "",
-                ""
-            ],
-            "resposta": 0,
-            "explicacao": ""
+        ]
         }
       },
       "geometry": {
@@ -170,17 +175,7 @@
         "imagens": [
           "imagens/dandara/dandara1.jpeg",
           "imagens/dandara/dandara2.jpeg"
-        ],
-        "quiz": {
-            "pergunta": "",
-            "opcoes": [
-                "",
-                "",
-                "",
-                ""
-            ],
-            "resposta": 0,
-            "explicacao": ""
+        ]
         }
       },
       "geometry": {
@@ -197,17 +192,7 @@
         "imagens": [
           "imagens/colonia-africana/colonia-africana1.jpeg",
           "imagens/colonia-africana/colonia-africana2.jpeg"
-        ],
-        "quiz": {
-            "pergunta": "",
-            "opcoes": [
-                "",
-                "",
-                "",
-                ""
-            ],
-            "resposta": 0,
-            "explicacao": ""
+        ]
         }
       },
       "geometry": {
